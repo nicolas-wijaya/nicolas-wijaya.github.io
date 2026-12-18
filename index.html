@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#142b36">
 <meta name="author" content="Nicolas Wijaya">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="description" content="Nicolas Wijaya adalah guru Matematika, Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu 2026–2028, serta pengembang dan pengelola website organisasi dan pendidikan.">
+<meta name="description" content="Nicolas Wijaya adalah guru Matematika, CEO KodeKita, Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu 2026–2028, serta pengembang website dan aplikasi digital.">
 <title>Nicolas Wijaya | Pendidik, Pengembang Web & Direktur LPP PC IPNU Indramayu</title>
 <link rel="canonical" href="https://nicolas-wijaya.github.io/">
 <meta property="og:url" content="https://nicolas-wijaya.github.io/">
@@ -41,9 +41,9 @@
     "name":"Nicolas Wijaya",
     "birthDate":"2005-09-24",
     "image":"https://i.postimg.cc/xjgvcVXf/avatar-10-1782762687.png",
-    "jobTitle":["Guru Matematika","Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu"],
+    "jobTitle":["Guru Matematika","CEO KodeKita","Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu"],
     "description":"Guru Matematika aktif di MTs Swasta Hidayatul Ma'arif Temiyang, Indramayu; mahasiswa S1 Pendidikan Matematika Universitas Terbuka melalui SALUT Patrol Indramayu; web developer.",
-    "worksFor":{"@type":"EducationalOrganization","name":"MTs Swasta Hidayatul Ma'arif Temiyang","address":{"@type":"PostalAddress","addressLocality":"Indramayu","addressRegion":"Jawa Barat","addressCountry":"ID"}},
+    "worksFor":[{"@type":"EducationalOrganization","name":"MTs Swasta Hidayatul Ma'arif Temiyang","address":{"@type":"PostalAddress","addressLocality":"Indramayu","addressRegion":"Jawa Barat","addressCountry":"ID"}},{"@type":"Organization","name":"KodeKita","url":"https://kodekita.web.id/"}],
     "knowsAbout":["Matematika","Pendidikan Matematika","Kepemimpinan organisasi","Pers dan penerbitan","Pengembangan dan pengelolaan website","HTML","CSS","JavaScript","PHP","Python"],
     "sameAs":["https://instagram.com/nichlswjy_"]
   }
@@ -118,6 +118,16 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,246,242,.96);border-
     </div>
    </article>
    <article class="portfolio-card reveal">
+    <article class="portfolio-card reveal">
+    <span class="card-kicker">Kepemimpinan perusahaan teknologi</span>
+    <span class="period">Chief Executive Officer (CEO)</span>
+    <h3>KodeKita — Website &amp; Aplikasi Digital</h3>
+    <p>Menjabat sebagai CEO di <strong>KodeKita</strong>, perusahaan yang bergerak di bidang jasa pengembangan website dan aplikasi digital.</p>
+    <div class="site-list">
+     <a class="site-link" href="https://kodekita.web.id/" target="_blank" rel="noopener noreferrer"><span>kodekita.web.id</span><span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="portfolio-card reveal">
     <span class="card-kicker">Pengelolaan website pendidikan</span>
     <h3>MTs Swasta Hidayatul Ma’arif Temiyang</h3>
     <p>Mengelola website madrasah beserta subdomainnya untuk menunjang kebutuhan informasi dan publikasi digital lembaga pendidikan.</p>
@@ -140,7 +150,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,246,242,.96);border-
 <section class="section contact" id="kontak" aria-labelledby="contact-title"><div class="container contact-grid"><div class="reveal"><span class="eyebrow">05 / Kontak</span><h2 id="contact-title">Mari terhubung.</h2><p>Terbuka untuk diskusi tentang pendidikan Matematika, pengembangan web, dan peluang kolaborasi.</p></div><div class="contact-list reveal"><a class="contact-link" href="https://wa.me/6283101214581" target="_blank" rel="noopener noreferrer"><span><small>WhatsApp</small><strong>+62 831-0121-4581</strong></span><span class="arrow" aria-hidden="true">↗</span></a><a class="contact-link" href="https://instagram.com/nichlswjy_" target="_blank" rel="noopener noreferrer"><span><small>Instagram</small><strong>@nichlswjy_</strong></span><span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
 </main><footer><div class="container footer-inner"><span>© <span id="year">2026</span> Nicolas Wijaya. Semua hak dilindungi.</span><a href="#beranda">Kembali ke atas ↑</a></div></footer>
 <script>
-(()=>{'use strict';const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Tutup menu':'Buka menu')});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Buka menu')}));document.getElementById('year').textContent=new Date().getFullYear();const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const reveal=document.querySelectorAll('.reveal');if(reduce||!('IntersectionObserver'in window)){reveal.forEach(el=>el.classList.add('visible'))}else{const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.1});reveal.forEach(el=>observer.observe(el))}const el=document.getElementById('typing');let phrases=['Guru Matematika','Direktur LPP PC IPNU Indramayu','Web Developer'];let p=0,i=phrases[0].length,del=true;window.setPortfolioTypingLanguage=lang=>{phrases=lang==='en'?['Mathematics Teacher','Director of Press & Publishing, IPNU Indramayu','Web Developer']:['Guru Matematika','Direktur LPP PC IPNU Indramayu','Web Developer'];p=0;i=0;del=false;el.textContent='';};if(reduce){el.textContent=phrases[0];document.querySelector('.cursor').style.display='none';return}function tick(){const s=phrases[p];if(del){i--;el.textContent=s.slice(0,i);if(i<=0){del=false;p=(p+1)%phrases.length;setTimeout(tick,350);return}}else{i++;el.textContent=s.slice(0,i);if(i>=s.length){del=true;setTimeout(tick,2000);return}}setTimeout(tick,del?42:76)}setTimeout(tick,2300)})();
+(()=>{'use strict';const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Tutup menu':'Buka menu')});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Buka menu')}));document.getElementById('year').textContent=new Date().getFullYear();const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const reveal=document.querySelectorAll('.reveal');if(reduce||!('IntersectionObserver'in window)){reveal.forEach(el=>el.classList.add('visible'))}else{const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.1});reveal.forEach(el=>observer.observe(el))}const el=document.getElementById('typing');let phrases=['Guru Matematika','CEO KodeKita','Direktur LPP PC IPNU Indramayu','Web Developer'];let p=0,i=phrases[0].length,del=true;window.setPortfolioTypingLanguage=lang=>{phrases=lang==='en'?['Mathematics Teacher','CEO of KodeKita','Director of Press & Publishing, IPNU Indramayu','Web Developer']:['Guru Matematika','CEO KodeKita','Direktur LPP PC IPNU Indramayu','Web Developer'];p=0;i=0;del=false;el.textContent='';};if(reduce){el.textContent=phrases[0];document.querySelector('.cursor').style.display='none';return}function tick(){const s=phrases[p];if(del){i--;el.textContent=s.slice(0,i);if(i<=0){del=false;p=(p+1)%phrases.length;setTimeout(tick,350);return}}else{i++;el.textContent=s.slice(0,i);if(i>=s.length){del=true;setTimeout(tick,2000);return}}setTimeout(tick,del?42:76)}setTimeout(tick,2300)})();
 </script>
 <script>
 (() => {
@@ -317,8 +327,8 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,246,242,.96);border-
       : 'Nicolas Wijaya | Guru Matematika di Indramayu & Web Developer';
 
     const description = isEnglish
-      ? 'Nicolas Wijaya is a Mathematics teacher, Director of the Press and Publishing Institution of PC IPNU Indramayu for 2026–2028, and a website developer and manager.'
-      : 'Nicolas Wijaya adalah guru Matematika, Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu 2026–2028, serta pengembang dan pengelola website organisasi dan pendidikan.';
+      ? 'Nicolas Wijaya is a Mathematics teacher, CEO of KodeKita, Director of the Press and Publishing Institution of PC IPNU Indramayu for 2026–2028, and a developer of websites and digital applications.'
+      : 'Nicolas Wijaya adalah guru Matematika, CEO KodeKita, Direktur Lembaga Pers dan Penerbitan PC IPNU Indramayu 2026–2028, serta pengembang website dan aplikasi digital.';
 
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
